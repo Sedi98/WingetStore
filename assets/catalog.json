@@ -1,0 +1,1807 @@
+[
+  {
+    "title": "Browsers",
+    "apps": [
+      {
+        "name": "Google Chrome",
+        "id": "Google.Chrome",
+        "description": "Fast, popular browser with a huge extension library."
+      },
+      {
+        "name": "Mozilla Firefox",
+        "id": "Mozilla.Firefox",
+        "description": "Open-source browser focused on privacy."
+      },
+      {
+        "name": "Brave",
+        "id": "Brave.Brave",
+        "description": "Privacy browser with built-in ad and tracker blocking."
+      },
+      {
+        "name": "Opera",
+        "id": "Opera.Opera",
+        "description": "Browser with built-in VPN, sidebar apps and workspaces."
+      },
+      {
+        "name": "Opera GX",
+        "id": "Opera.OperaGX",
+        "description": "Gaming-oriented Opera with CPU/RAM limiters."
+      },
+      {
+        "name": "Vivaldi",
+        "id": "Vivaldi.Vivaldi",
+        "description": "Highly customizable browser with tab stacking and notes."
+      },
+      {
+        "name": "Tor Browser",
+        "id": "TorProject.TorBrowser",
+        "description": "Anonymous browsing through the Tor network."
+      },
+      {
+        "name": "LibreWolf",
+        "id": "LibreWolf.LibreWolf",
+        "description": "Privacy-hardened Firefox fork."
+      },
+      {
+        "name": "Chromium",
+        "id": "Hibbiki.Chromium",
+        "description": "Open-source base of Chrome without Google services."
+      },
+      {
+        "name": "Microsoft Edge",
+        "id": "Microsoft.Edge",
+        "description": "Chromium-based browser from Microsoft."
+      },
+      {
+        "name": "Zen Browser",
+        "id": "Zen-Team.Zen-Browser",
+        "description": "Calm Firefox-based browser with vertical tabs."
+      },
+      {
+        "name": "Waterfox",
+        "id": "Waterfox.Waterfox",
+        "description": "Firefox-based browser focused on privacy and customization."
+      },
+      {
+        "name": "Chrome Canary",
+        "id": "Google.Chrome.Canary",
+        "description": "Nightly build of Chrome for early features."
+      }
+    ]
+  },
+  {
+    "title": "Development",
+    "apps": [
+      {
+        "name": "Visual Studio Code",
+        "id": "Microsoft.VisualStudioCode",
+        "description": "Lightweight, extensible code editor from Microsoft."
+      },
+      {
+        "name": "Git",
+        "id": "Git.Git",
+        "description": "Distributed version control system."
+      },
+      {
+        "name": "GitHub Desktop",
+        "id": "GitHub.GitHubDesktop",
+        "description": "Simple Git client for GitHub repositories."
+      },
+      {
+        "name": "GitHub CLI",
+        "id": "GitHub.cli",
+        "description": "Use GitHub pull requests, issues and more from the terminal."
+      },
+      {
+        "name": "Python 3.12",
+        "id": "Python.Python.3.12",
+        "description": "Python programming language, version 3.12."
+      },
+      {
+        "name": "Node.js LTS",
+        "id": "OpenJS.NodeJS.LTS",
+        "description": "JavaScript runtime, long-term support release."
+      },
+      {
+        "name": "Rustup",
+        "id": "Rustlang.Rustup",
+        "description": "Rust toolchain installer and version manager."
+      },
+      {
+        "name": "Go",
+        "id": "GoLang.Go",
+        "description": "The Go programming language toolchain."
+      },
+      {
+        "name": "Docker Desktop",
+        "id": "Docker.DockerDesktop",
+        "description": "Build and run containers on your machine."
+      },
+      {
+        "name": "IntelliJ IDEA Community",
+        "id": "JetBrains.IntelliJIDEA.Community",
+        "description": "Free Java and Kotlin IDE from JetBrains."
+      },
+      {
+        "name": "PyCharm Community",
+        "id": "JetBrains.PyCharm.Community",
+        "description": "Free Python IDE from JetBrains."
+      },
+      {
+        "name": "Android Studio",
+        "id": "Google.AndroidStudio",
+        "description": "Official IDE for Android development."
+      },
+      {
+        "name": "Postman",
+        "id": "Postman.Postman",
+        "description": "API client for building and testing HTTP requests."
+      },
+      {
+        "name": "Insomnia",
+        "id": "Insomnia.Insomnia",
+        "description": "Open-source API client for REST and GraphQL."
+      },
+      {
+        "name": "Sublime Text 4",
+        "id": "SublimeHQ.SublimeText.4",
+        "description": "Fast, minimal text and code editor."
+      },
+      {
+        "name": "Neovim",
+        "id": "Neovim.Neovim",
+        "description": "Modern, extensible Vim-based editor."
+      },
+      {
+        "name": "Zed",
+        "id": "ZedIndustries.Zed",
+        "description": "High-performance multiplayer code editor."
+      },
+      {
+        "name": "Cursor",
+        "id": "Anysphere.Cursor",
+        "description": "AI-powered code editor."
+      },
+      {
+        "name": "Windows Terminal",
+        "id": "Microsoft.WindowsTerminal",
+        "description": "Modern tabbed terminal for Windows."
+      },
+      {
+        "name": "PowerShell",
+        "id": "Microsoft.PowerShell",
+        "description": "Cross-platform PowerShell shell and scripting language."
+      },
+      {
+        "name": "Visual Studio 2022 Community",
+        "id": "Microsoft.VisualStudio.2022.Community",
+        "description": "Full-featured IDE for .NET and C++."
+      },
+      {
+        "name": ".NET SDK 8",
+        "id": "Microsoft.DotNet.SDK.8",
+        "description": ".NET 8 software development kit."
+      },
+      {
+        "name": "CMake",
+        "id": "Kitware.CMake",
+        "description": "Cross-platform build system generator."
+      },
+      {
+        "name": "LLVM",
+        "id": "LLVM.LLVM",
+        "description": "Clang compiler and LLVM toolchain."
+      },
+      {
+        "name": "MSYS2",
+        "id": "MSYS2.MSYS2",
+        "description": "Unix-like build environment and package manager for Windows."
+      },
+      {
+        "name": "HeidiSQL",
+        "id": "HeidiSQL.HeidiSQL",
+        "description": "Lightweight client for MySQL, MariaDB and PostgreSQL."
+      },
+      {
+        "name": "Wireshark",
+        "id": "WiresharkFoundation.Wireshark",
+        "description": "Network protocol analyzer."
+      },
+      {
+        "name": "WinSCP",
+        "id": "WinSCP.WinSCP",
+        "description": "SFTP, FTP and SCP file transfer client."
+      },
+      {
+        "name": "PuTTY",
+        "id": "PuTTY.PuTTY",
+        "description": "SSH and telnet client."
+      },
+      {
+        "name": "Fiddler Everywhere",
+        "id": "Telerik.Fiddler.Everywhere",
+        "description": "Web debugging proxy."
+      },
+      {
+        "name": "Visual Studio Code Insiders",
+        "id": "Microsoft.VisualStudioCode.Insiders",
+        "description": "Daily builds of VS Code with the newest features."
+      },
+      {
+        "name": "VSCodium",
+        "id": "VSCodium.VSCodium",
+        "description": "VS Code builds without Microsoft telemetry."
+      },
+      {
+        "name": "Python 3.13",
+        "id": "Python.Python.3.13",
+        "description": "Python programming language, version 3.13."
+      },
+      {
+        "name": "Node.js",
+        "id": "OpenJS.NodeJS",
+        "description": "Current release of the Node.js JavaScript runtime."
+      },
+      {
+        "name": "Bun",
+        "id": "Oven-sh.Bun",
+        "description": "Fast all-in-one JavaScript runtime and toolkit."
+      },
+      {
+        "name": "Deno",
+        "id": "DenoLand.Deno",
+        "description": "Secure runtime for JavaScript and TypeScript."
+      },
+      {
+        "name": "pnpm",
+        "id": "pnpm.pnpm",
+        "description": "Fast, disk-efficient Node package manager."
+      },
+      {
+        "name": "Yarn",
+        "id": "Yarn.Yarn",
+        "description": "JavaScript package manager."
+      },
+      {
+        "name": "Ruby",
+        "id": "RubyInstallerTeam.Ruby.3.3",
+        "description": "Ruby programming language for Windows."
+      },
+      {
+        "name": "PHP",
+        "id": "PHP.PHP.8.3",
+        "description": "PHP scripting language, version 8.3."
+      },
+      {
+        "name": "Zig",
+        "id": "zig.zig",
+        "description": "Systems programming language and toolchain."
+      },
+      {
+        "name": "Lazygit",
+        "id": "JesseDuffield.lazygit",
+        "description": "Simple terminal UI for Git."
+      },
+      {
+        "name": "GitKraken",
+        "id": "Axosoft.GitKraken",
+        "description": "Visual Git client."
+      },
+      {
+        "name": "TortoiseGit",
+        "id": "TortoiseGit.TortoiseGit",
+        "description": "Git client integrated into Windows Explorer."
+      },
+      {
+        "name": "Sourcetree",
+        "id": "Atlassian.Sourcetree",
+        "description": "Free Git GUI from Atlassian."
+      },
+      {
+        "name": "WebStorm",
+        "id": "JetBrains.WebStorm",
+        "description": "JetBrains IDE for JavaScript and TypeScript."
+      },
+      {
+        "name": "CLion",
+        "id": "JetBrains.CLion",
+        "description": "JetBrains IDE for C and C++."
+      },
+      {
+        "name": "GoLand",
+        "id": "JetBrains.GoLand",
+        "description": "JetBrains IDE for Go."
+      },
+      {
+        "name": "RustRover",
+        "id": "JetBrains.RustRover",
+        "description": "JetBrains IDE for Rust."
+      },
+      {
+        "name": "Eclipse Temurin JDK 17",
+        "id": "EclipseAdoptium.Temurin.17.JDK",
+        "description": "Java development kit 17 from Eclipse Adoptium."
+      },
+      {
+        "name": "Starship",
+        "id": "Starship.Starship",
+        "description": "Fast, customizable shell prompt."
+      },
+      {
+        "name": "Oh My Posh",
+        "id": "JanDeDobbeleer.OhMyPosh",
+        "description": "Prompt theme engine for any shell."
+      },
+      {
+        "name": "Fork",
+        "id": "Fork.Fork",
+        "description": "Fast and friendly Git client."
+      },
+      {
+        "name": "Kubernetes CLI",
+        "id": "Kubernetes.kubectl",
+        "description": "Command-line tool for Kubernetes clusters."
+      },
+      {
+        "name": "Terraform",
+        "id": "Hashicorp.Terraform",
+        "description": "Infrastructure as code tool."
+      },
+      {
+        "name": "Azure CLI",
+        "id": "Microsoft.AzureCLI",
+        "description": "Command-line tools for Microsoft Azure."
+      },
+      {
+        "name": "AWS CLI",
+        "id": "Amazon.AWSCLI",
+        "description": "Command-line interface for Amazon Web Services."
+      },
+      {
+        "name": "Ngrok",
+        "id": "Ngrok.Ngrok",
+        "description": "Expose local servers to the internet."
+      },
+      {
+        "name": "Beekeeper Studio",
+        "id": "beekeeper-studio.beekeeper-studio",
+        "description": "Modern SQL editor and database manager."
+      },
+      {
+        "name": "MongoDB Compass",
+        "id": "MongoDB.Compass.Full",
+        "description": "GUI for MongoDB."
+      },
+      {
+        "name": "pgAdmin 4",
+        "id": "PostgreSQL.pgAdmin",
+        "description": "Administration tool for PostgreSQL."
+      },
+      {
+        "name": "PostgreSQL 16",
+        "id": "PostgreSQL.PostgreSQL.16",
+        "description": "PostgreSQL database server, version 16."
+      },
+      {
+        "name": "MySQL",
+        "id": "Oracle.MySQL",
+        "description": "MySQL database server."
+      },
+      {
+        "name": "Bruno",
+        "id": "Bruno.Bruno",
+        "description": "Open-source API client with git-friendly collections."
+      },
+      {
+        "name": "Notepads",
+        "id": "JackieLiu.NotepadsApp",
+        "description": "Minimalist modern notepad."
+      },
+      {
+        "name": "HxD",
+        "id": "MHNexus.HxD",
+        "description": "Hex editor and disk editor."
+      },
+      {
+        "name": "Meld",
+        "id": "Meld.Meld",
+        "description": "Visual diff and merge tool."
+      },
+      {
+        "name": "WinMerge",
+        "id": "WinMerge.WinMerge",
+        "description": "Compare and merge files and folders."
+      }
+    ]
+  },
+  {
+    "title": "Media",
+    "apps": [
+      {
+        "name": "VLC",
+        "id": "VideoLAN.VLC",
+        "description": "Plays almost any video or audio format."
+      },
+      {
+        "name": "MPV",
+        "id": "shinchiro.mpv",
+        "description": "Minimal, powerful command-line media player."
+      },
+      {
+        "name": "PotPlayer",
+        "id": "Daum.PotPlayer",
+        "description": "Feature-rich media player."
+      },
+      {
+        "name": "OBS Studio",
+        "id": "OBSProject.OBSStudio",
+        "description": "Screen recording and live streaming."
+      },
+      {
+        "name": "Spotify",
+        "id": "Spotify.Spotify",
+        "description": "Music streaming service."
+      },
+      {
+        "name": "Audacity",
+        "id": "Audacity.Audacity",
+        "description": "Free multi-track audio editor and recorder."
+      },
+      {
+        "name": "HandBrake",
+        "id": "HandBrake.HandBrake",
+        "description": "Open-source video transcoder."
+      },
+      {
+        "name": "FFmpeg",
+        "id": "Gyan.FFmpeg",
+        "description": "Command-line toolkit for converting audio and video."
+      },
+      {
+        "name": "Kdenlive",
+        "id": "KDE.Kdenlive",
+        "description": "Open-source video editor."
+      },
+      {
+        "name": "Shotcut",
+        "id": "Meltytech.Shotcut",
+        "description": "Cross-platform video editor."
+      },
+      {
+        "name": "foobar2000",
+        "id": "PeterPawlowski.foobar2000",
+        "description": "Lightweight, customizable audio player."
+      },
+      {
+        "name": "yt-dlp",
+        "id": "yt-dlp.yt-dlp",
+        "description": "Command-line video and audio downloader."
+      },
+      {
+        "name": "MediaInfo",
+        "id": "MediaArea.MediaInfo.GUI",
+        "description": "Shows technical details of media files."
+      },
+      {
+        "name": "MKVToolNix",
+        "id": "MoritzBunkus.MKVToolNix",
+        "description": "Create and edit Matroska (MKV) files."
+      },
+      {
+        "name": "Jellyfin Media Player",
+        "id": "Jellyfin.JellyfinMediaPlayer",
+        "description": "Desktop client for your Jellyfin media server."
+      },
+      {
+        "name": "K-Lite Codec Pack",
+        "id": "CodecGuide.K-LiteCodecPack.Standard",
+        "description": "Collection of audio and video codecs."
+      },
+      {
+        "name": "Kodi",
+        "id": "XBMCFoundation.Kodi",
+        "description": "Home theater and media center software."
+      },
+      {
+        "name": "Plex",
+        "id": "Plex.Plex",
+        "description": "Desktop client for your Plex media server."
+      },
+      {
+        "name": "Stremio",
+        "id": "Stremio.Stremio",
+        "description": "Video streaming hub."
+      },
+      {
+        "name": "AIMP",
+        "id": "AIMP.AIMP",
+        "description": "Audio player with a clean interface."
+      },
+      {
+        "name": "Winamp",
+        "id": "Winamp.Winamp",
+        "description": "The classic audio player, revived."
+      },
+      {
+        "name": "ScreenToGif",
+        "id": "NickeManarin.ScreenToGif",
+        "description": "Record screen and save as GIF or video."
+      },
+      {
+        "name": "OpenShot",
+        "id": "OpenShot.OpenShot",
+        "description": "Easy-to-use open-source video editor."
+      },
+      {
+        "name": "LMMS",
+        "id": "LMMS.LMMS",
+        "description": "Free music production software."
+      },
+      {
+        "name": "MuseScore",
+        "id": "Musescore.Musescore",
+        "description": "Music notation and composition."
+      },
+      {
+        "name": "HandBrake CLI",
+        "id": "HandBrake.HandBrake.CLI",
+        "description": "Command-line version of HandBrake."
+      },
+      {
+        "name": "Subtitle Edit",
+        "id": "Nikse.SubtitleEdit",
+        "description": "Edit and synchronize video subtitles."
+      },
+      {
+        "name": "iTunes",
+        "id": "Apple.iTunes",
+        "description": "Apple media player and device manager."
+      }
+    ]
+  },
+  {
+    "title": "Graphics & Design",
+    "apps": [
+      {
+        "name": "GIMP",
+        "id": "GIMP.GIMP.3",
+        "description": "Free image editor, an alternative to Photoshop."
+      },
+      {
+        "name": "Inkscape",
+        "id": "Inkscape.Inkscape",
+        "description": "Vector graphics editor."
+      },
+      {
+        "name": "Krita",
+        "id": "KDE.Krita",
+        "description": "Digital painting and illustration."
+      },
+      {
+        "name": "Blender",
+        "id": "BlenderFoundation.Blender",
+        "description": "3D modeling, animation and rendering."
+      },
+      {
+        "name": "Paint.NET",
+        "id": "dotPDN.PaintDotNet",
+        "description": "Simple, fast image editor."
+      },
+      {
+        "name": "Figma",
+        "id": "Figma.Figma",
+        "description": "Collaborative interface design tool."
+      },
+      {
+        "name": "Canva",
+        "id": "Canva.Canva",
+        "description": "Easy graphic design for social media and documents."
+      },
+      {
+        "name": "IrfanView",
+        "id": "IrfanSkiljan.IrfanView",
+        "description": "Fast image viewer and converter."
+      },
+      {
+        "name": "XnView MP",
+        "id": "XnSoft.XnViewMP",
+        "description": "Image viewer, browser and converter."
+      },
+      {
+        "name": "ImageMagick",
+        "id": "ImageMagick.ImageMagick",
+        "description": "Command-line image processing."
+      },
+      {
+        "name": "darktable",
+        "id": "darktable.darktable",
+        "description": "RAW photo workflow and editor."
+      },
+      {
+        "name": "FreeCAD",
+        "id": "FreeCAD.FreeCAD",
+        "description": "Parametric 3D CAD modeler."
+      },
+      {
+        "name": "Pinta",
+        "id": "Pinta.Pinta",
+        "description": "Simple drawing and image editing."
+      },
+      {
+        "name": "Godot Engine",
+        "id": "GodotEngine.GodotEngine",
+        "description": "Open-source game engine."
+      },
+      {
+        "name": "Unity Hub",
+        "id": "Unity.UnityHub",
+        "description": "Manage Unity editors and projects."
+      },
+      {
+        "name": "OpenSCAD",
+        "id": "OpenSCAD.OpenSCAD",
+        "description": "Programmer's solid 3D CAD modeler."
+      },
+      {
+        "name": "Ultimaker Cura",
+        "id": "Ultimaker.Cura",
+        "description": "3D printing slicer."
+      },
+      {
+        "name": "PrusaSlicer",
+        "id": "Prusa3D.PrusaSlicer",
+        "description": "3D printing slicer from Prusa."
+      },
+      {
+        "name": "Draw.io",
+        "id": "JGraph.Draw",
+        "description": "Diagramming and flowchart tool."
+      },
+      {
+        "name": "Lunacy",
+        "id": "Icons8.Lunacy",
+        "description": "Free design tool with built-in assets."
+      }
+    ]
+  },
+  {
+    "title": "Communication",
+    "apps": [
+      {
+        "name": "Discord",
+        "id": "Discord.Discord",
+        "description": "Voice, video and text chat for communities."
+      },
+      {
+        "name": "Telegram",
+        "id": "Telegram.TelegramDesktop",
+        "description": "Fast cloud-based messenger."
+      },
+      {
+        "name": "Zoom",
+        "id": "Zoom.Zoom",
+        "description": "Video meetings and webinars."
+      },
+      {
+        "name": "Slack",
+        "id": "SlackTechnologies.Slack",
+        "description": "Team messaging and collaboration."
+      },
+      {
+        "name": "Microsoft Teams",
+        "id": "Microsoft.Teams",
+        "description": "Chat, meetings and collaboration from Microsoft."
+      },
+      {
+        "name": "Signal",
+        "id": "OpenWhisperSystems.Signal",
+        "description": "Private, end-to-end encrypted messenger."
+      },
+      {
+        "name": "Thunderbird",
+        "id": "Mozilla.Thunderbird",
+        "description": "Free email client from Mozilla."
+      },
+      {
+        "name": "Element",
+        "id": "Element.Element",
+        "description": "Matrix-based secure chat."
+      },
+      {
+        "name": "Mumble",
+        "id": "Mumble.Mumble.Client",
+        "description": "Low-latency voice chat for gamers."
+      },
+      {
+        "name": "TeamSpeak",
+        "id": "TeamSpeakSystems.TeamSpeakClient",
+        "description": "Voice communication for teams and gamers."
+      },
+      {
+        "name": "Zoom Workplace",
+        "id": "Zoom.Zoom.EXE",
+        "description": "Zoom desktop with the full workplace suite."
+      },
+      {
+        "name": "Discord PTB",
+        "id": "Discord.Discord.PTB",
+        "description": "Public test build of Discord."
+      },
+      {
+        "name": "Telegram Beta",
+        "id": "Telegram.TelegramDesktop.Beta",
+        "description": "Beta channel of Telegram Desktop."
+      },
+      {
+        "name": "Webex",
+        "id": "Cisco.Webex",
+        "description": "Video meetings from Cisco."
+      },
+      {
+        "name": "Mailspring",
+        "id": "Foundry376.Mailspring",
+        "description": "Beautiful, fast email client."
+      },
+      {
+        "name": "eM Client",
+        "id": "eMClient.eMClient",
+        "description": "Email, calendar and tasks client."
+      },
+      {
+        "name": "Mailbird",
+        "id": "Mailbird.Mailbird",
+        "description": "Unified inbox email client."
+      },
+      {
+        "name": "Jami",
+        "id": "SFLinux.Jami",
+        "description": "Private, distributed communication platform."
+      },
+      {
+        "name": "Guilded",
+        "id": "Guilded.Guilded",
+        "description": "Chat and community platform."
+      }
+    ]
+  },
+  {
+    "title": "Utilities",
+    "apps": [
+      {
+        "name": "7-Zip",
+        "id": "7zip.7zip",
+        "description": "Open-source file archiver with high compression."
+      },
+      {
+        "name": "WinRAR",
+        "id": "RARLab.WinRAR",
+        "description": "Archive manager for RAR and ZIP."
+      },
+      {
+        "name": "PeaZip",
+        "id": "Giorgiotani.Peazip",
+        "description": "Free archiver supporting many formats."
+      },
+      {
+        "name": "Notepad++",
+        "id": "Notepad++.Notepad++",
+        "description": "Lightweight source-code and text editor."
+      },
+      {
+        "name": "PowerToys",
+        "id": "Microsoft.PowerToys",
+        "description": "Productivity tools for Windows power users."
+      },
+      {
+        "name": "Everything",
+        "id": "voidtools.Everything",
+        "description": "Instant file name search."
+      },
+      {
+        "name": "ShareX",
+        "id": "ShareX.ShareX",
+        "description": "Screen capture, recording and sharing."
+      },
+      {
+        "name": "Greenshot",
+        "id": "Greenshot.Greenshot",
+        "description": "Lightweight screenshot tool with annotations."
+      },
+      {
+        "name": "Flameshot",
+        "id": "Flameshot.Flameshot",
+        "description": "Powerful screenshot tool with editing."
+      },
+      {
+        "name": "AutoHotkey",
+        "id": "AutoHotkey.AutoHotkey",
+        "description": "Scripting language for keyboard and mouse automation."
+      },
+      {
+        "name": "Rufus",
+        "id": "Rufus.Rufus",
+        "description": "Create bootable USB drives."
+      },
+      {
+        "name": "balenaEtcher",
+        "id": "Balena.Etcher",
+        "description": "Flash OS images to USB drives and SD cards."
+      },
+      {
+        "name": "Ventoy",
+        "id": "Ventoy.Ventoy",
+        "description": "Multi-boot USB drive creator."
+      },
+      {
+        "name": "CPU-Z",
+        "id": "CPUID.CPU-Z",
+        "description": "Shows detailed CPU, RAM and mainboard info."
+      },
+      {
+        "name": "HWiNFO",
+        "id": "REALiX.HWiNFO",
+        "description": "Hardware information and monitoring."
+      },
+      {
+        "name": "CrystalDiskInfo",
+        "id": "CrystalDewWorld.CrystalDiskInfo",
+        "description": "Disk health monitoring (S.M.A.R.T.)."
+      },
+      {
+        "name": "CrystalDiskMark",
+        "id": "CrystalDewWorld.CrystalDiskMark",
+        "description": "Disk speed benchmark."
+      },
+      {
+        "name": "TreeSize Free",
+        "id": "JAMSoftware.TreeSize.Free",
+        "description": "Find out what uses your disk space."
+      },
+      {
+        "name": "WizTree",
+        "id": "AntibodySoftware.WizTree",
+        "description": "Very fast disk space analyzer."
+      },
+      {
+        "name": "BleachBit",
+        "id": "BleachBit.BleachBit",
+        "description": "Disk cleaner and privacy tool."
+      },
+      {
+        "name": "Revo Uninstaller",
+        "id": "RevoUninstaller.RevoUninstaller",
+        "description": "Thorough program uninstaller."
+      },
+      {
+        "name": "Bulk Crap Uninstaller",
+        "id": "Klocman.BulkCrapUninstaller",
+        "description": "Remove many programs at once."
+      },
+      {
+        "name": "Sysinternals Suite",
+        "id": "Microsoft.Sysinternals.Suite",
+        "description": "Advanced Windows system utilities."
+      },
+      {
+        "name": "Process Explorer",
+        "id": "Microsoft.Sysinternals.ProcessExplorer",
+        "description": "Detailed view of running processes."
+      },
+      {
+        "name": "Ditto",
+        "id": "Ditto.Ditto",
+        "description": "Clipboard history manager."
+      },
+      {
+        "name": "Flow Launcher",
+        "id": "Flow-Launcher.Flow-Launcher",
+        "description": "Quick launcher and search tool."
+      },
+      {
+        "name": "Files",
+        "id": "FilesCommunity.Files",
+        "description": "Modern file manager for Windows."
+      },
+      {
+        "name": "Total Commander",
+        "id": "Ghisler.TotalCommander",
+        "description": "Classic dual-pane file manager."
+      },
+      {
+        "name": "qBittorrent",
+        "id": "qBittorrent.qBittorrent",
+        "description": "Ad-free open-source BitTorrent client."
+      },
+      {
+        "name": "Internet Download Manager",
+        "id": "Tonec.InternetDownloadManager",
+        "description": "Accelerates and schedules downloads."
+      },
+      {
+        "name": "Free Download Manager",
+        "id": "SoftDeluxe.FreeDownloadManager",
+        "description": "Download manager with torrent support."
+      },
+      {
+        "name": "SumatraPDF",
+        "id": "SumatraPDF.SumatraPDF",
+        "description": "Lightweight PDF, ePub and comic reader."
+      },
+      {
+        "name": "Adobe Acrobat Reader",
+        "id": "Adobe.Acrobat.Reader.64-bit",
+        "description": "Official PDF viewer."
+      },
+      {
+        "name": "Foxit PDF Reader",
+        "id": "Foxit.FoxitReader",
+        "description": "Fast PDF reader."
+      },
+      {
+        "name": "Calibre",
+        "id": "calibre.calibre",
+        "description": "E-book manager and converter."
+      },
+      {
+        "name": "Rainmeter",
+        "id": "Rainmeter.Rainmeter",
+        "description": "Customizable desktop widgets and skins."
+      },
+      {
+        "name": "f.lux",
+        "id": "flux.flux",
+        "description": "Adjusts screen color to the time of day."
+      },
+      {
+        "name": "Windhawk",
+        "id": "RamenSoftware.Windhawk",
+        "description": "Customize Windows with small mods."
+      },
+      {
+        "name": "NanaZip",
+        "id": "M2Team.NanaZip",
+        "description": "Modern 7-Zip fork for Windows 11."
+      },
+      {
+        "name": "Bandizip",
+        "id": "Bandisoft.Bandizip",
+        "description": "Fast archiver with a simple interface."
+      },
+      {
+        "name": "Chocolatey",
+        "id": "Chocolatey.Chocolatey",
+        "description": "Windows package manager."
+      },
+      {
+        "name": "Notepad3",
+        "id": "Rizonesoft.Notepad3",
+        "description": "Fast text editor based on Scintilla."
+      },
+      {
+        "name": "EarTrumpet",
+        "id": "File-New-Project.EarTrumpet",
+        "description": "Per-app volume control for Windows."
+      },
+      {
+        "name": "TranslucentTB",
+        "id": "9PF4KZ2VN4W9",
+        "description": "Makes the taskbar transparent."
+      },
+      {
+        "name": "ExplorerPatcher",
+        "id": "valinet.ExplorerPatcher",
+        "description": "Restore classic Windows taskbar and Explorer features."
+      },
+      {
+        "name": "AutoRuns",
+        "id": "Microsoft.Sysinternals.Autoruns",
+        "description": "Shows all programs that start with Windows."
+      },
+      {
+        "name": "TCPView",
+        "id": "Microsoft.Sysinternals.TCPView",
+        "description": "Shows active network connections."
+      },
+      {
+        "name": "Process Monitor",
+        "id": "Microsoft.Sysinternals.ProcessMonitor",
+        "description": "Real-time file, registry and process monitor."
+      },
+      {
+        "name": "Glary Utilities",
+        "id": "Glarysoft.GlaryUtilities",
+        "description": "System optimization toolkit."
+      },
+      {
+        "name": "CCleaner",
+        "id": "Piriform.CCleaner",
+        "description": "System cleaner and optimizer."
+      },
+      {
+        "name": "Speccy",
+        "id": "Piriform.Speccy",
+        "description": "Detailed PC hardware information."
+      },
+      {
+        "name": "Recuva",
+        "id": "Piriform.Recuva",
+        "description": "Recover deleted files."
+      },
+      {
+        "name": "TestDisk",
+        "id": "CGSecurity.TestDisk",
+        "description": "Data recovery and partition repair."
+      },
+      {
+        "name": "EaseUS Partition Master",
+        "id": "EaseUS.PartitionMaster",
+        "description": "Partition manager."
+      },
+      {
+        "name": "Duplicati",
+        "id": "Duplicati.Duplicati",
+        "description": "Encrypted backups to cloud storage."
+      },
+      {
+        "name": "CopyQ",
+        "id": "hluk.CopyQ",
+        "description": "Advanced clipboard manager."
+      },
+      {
+        "name": "Clipboard Fusion",
+        "id": "BinaryFortress.ClipboardFusion",
+        "description": "Clipboard manager with macros."
+      },
+      {
+        "name": "Lively Wallpaper",
+        "id": "rocksdanister.LivelyWallpaper",
+        "description": "Animated desktop wallpapers."
+      },
+      {
+        "name": "QuickLook",
+        "id": "QL-Win.QuickLook",
+        "description": "Preview files with the space bar."
+      },
+      {
+        "name": "Bulk Rename Utility",
+        "id": "TGRMNSoftware.BulkRenameUtility",
+        "description": "Rename many files at once."
+      },
+      {
+        "name": "Advanced Renamer",
+        "id": "HulubuluSoftware.AdvancedRenamer",
+        "description": "Batch file renaming."
+      },
+      {
+        "name": "Everything 1.5",
+        "id": "voidtools.Everything.Alpha",
+        "description": "Alpha build of Everything search."
+      },
+      {
+        "name": "SmartFTP",
+        "id": "SmartSoft.SmartFTP",
+        "description": "FTP, SFTP and cloud client."
+      },
+      {
+        "name": "Cyberduck",
+        "id": "Iterate.Cyberduck",
+        "description": "Cloud storage and file transfer browser."
+      },
+      {
+        "name": "Auto Dark Mode",
+        "id": "ArminOsaj.AutoDarkMode",
+        "description": "Automatically switch between light and dark themes."
+      }
+    ]
+  },
+  {
+    "title": "Gaming",
+    "apps": [
+      {
+        "name": "Steam",
+        "id": "Valve.Steam",
+        "description": "Largest PC game store and launcher."
+      },
+      {
+        "name": "Epic Games Launcher",
+        "id": "EpicGames.EpicGamesLauncher",
+        "description": "Epic Games store and launcher."
+      },
+      {
+        "name": "GOG Galaxy",
+        "id": "GOG.Galaxy",
+        "description": "GOG store and unified game library."
+      },
+      {
+        "name": "Battle.net",
+        "id": "Blizzard.BattleNet",
+        "description": "Blizzard game launcher."
+      },
+      {
+        "name": "EA app",
+        "id": "ElectronicArts.EADesktop",
+        "description": "EA game launcher."
+      },
+      {
+        "name": "Ubisoft Connect",
+        "id": "Ubisoft.Connect",
+        "description": "Ubisoft game launcher."
+      },
+      {
+        "name": "Playnite",
+        "id": "Playnite.Playnite",
+        "description": "Open-source library manager for all your game launchers."
+      },
+      {
+        "name": "MSI Afterburner",
+        "id": "Guru3D.Afterburner",
+        "description": "GPU overclocking and monitoring."
+      },
+      {
+        "name": "RTSS",
+        "id": "Guru3D.RTSS",
+        "description": "On-screen display and frame rate limiter."
+      },
+      {
+        "name": "Logitech G HUB",
+        "id": "Logitech.GHUB",
+        "description": "Configure Logitech gaming gear."
+      },
+      {
+        "name": "Heroic Games Launcher",
+        "id": "HeroicGamesLauncher.HeroicGamesLauncher",
+        "description": "Open-source launcher for Epic, GOG and Amazon games."
+      },
+      {
+        "name": "Moonlight",
+        "id": "MoonlightGameStreamingProject.Moonlight",
+        "description": "Stream games from your PC to other devices."
+      },
+      {
+        "name": "Parsec",
+        "id": "Parsec.Parsec",
+        "description": "Low-latency remote desktop and game streaming."
+      },
+      {
+        "name": "Xbox",
+        "id": "9MV0B5HZVK9Z",
+        "description": "Xbox app for PC games and Game Pass."
+      },
+      {
+        "name": "itch.io",
+        "id": "ItchIo.Itch",
+        "description": "Indie games store and launcher."
+      },
+      {
+        "name": "Prism Launcher",
+        "id": "PrismLauncher.PrismLauncher",
+        "description": "Minecraft launcher with multiple instances."
+      },
+      {
+        "name": "Minecraft Launcher",
+        "id": "Mojang.MinecraftLauncher",
+        "description": "Official Minecraft launcher."
+      },
+      {
+        "name": "Roblox",
+        "id": "Roblox.Roblox",
+        "description": "Roblox game platform."
+      },
+      {
+        "name": "SteamCMD",
+        "id": "Valve.SteamCMD",
+        "description": "Command-line Steam client for servers."
+      },
+      {
+        "name": "Steam Link",
+        "id": "Valve.SteamLink",
+        "description": "Stream your Steam games to another device."
+      },
+      {
+        "name": "Cemu",
+        "id": "Cemu.Cemu",
+        "description": "Wii U emulator."
+      },
+      {
+        "name": "PCSX2",
+        "id": "PCSX2Team.PCSX2",
+        "description": "PlayStation 2 emulator."
+      },
+      {
+        "name": "RetroArch",
+        "id": "Libretro.RetroArch",
+        "description": "Frontend for emulators and game engines."
+      }
+    ]
+  },
+  {
+    "title": "Security & Privacy",
+    "apps": [
+      {
+        "name": "Bitwarden",
+        "id": "Bitwarden.Bitwarden",
+        "description": "Open-source password manager."
+      },
+      {
+        "name": "KeePassXC",
+        "id": "KeePassXCTeam.KeePassXC",
+        "description": "Offline password manager."
+      },
+      {
+        "name": "1Password",
+        "id": "AgileBits.1Password",
+        "description": "Password manager for individuals and teams."
+      },
+      {
+        "name": "Malwarebytes",
+        "id": "Malwarebytes.Malwarebytes",
+        "description": "Malware detection and removal."
+      },
+      {
+        "name": "Proton VPN",
+        "id": "Proton.ProtonVPN",
+        "description": "Secure, no-logs VPN."
+      },
+      {
+        "name": "WireGuard",
+        "id": "WireGuard.WireGuard",
+        "description": "Fast, modern VPN tunnel."
+      },
+      {
+        "name": "OpenVPN Connect",
+        "id": "OpenVPNTechnologies.OpenVPNConnect",
+        "description": "OpenVPN client."
+      },
+      {
+        "name": "Cloudflare WARP",
+        "id": "Cloudflare.Warp",
+        "description": "Faster, safer internet connection from Cloudflare."
+      },
+      {
+        "name": "VeraCrypt",
+        "id": "IDRIX.VeraCrypt",
+        "description": "Disk encryption software."
+      },
+      {
+        "name": "Cryptomator",
+        "id": "Cryptomator.Cryptomator",
+        "description": "Client-side encryption for cloud files."
+      },
+      {
+        "name": "O&O ShutUp10++",
+        "id": "OO-Software.ShutUp10",
+        "description": "Control Windows privacy settings."
+      },
+      {
+        "name": "Bitwarden CLI",
+        "id": "Bitwarden.CLI",
+        "description": "Command-line client for Bitwarden."
+      },
+      {
+        "name": "ProtonMail Bridge",
+        "id": "Proton.ProtonMailBridge",
+        "description": "Use Proton Mail with desktop email clients."
+      },
+      {
+        "name": "Proton Pass",
+        "id": "Proton.ProtonPass",
+        "description": "Privacy-focused password manager."
+      },
+      {
+        "name": "ExpressVPN",
+        "id": "ExpressVPN.ExpressVPN",
+        "description": "VPN service."
+      },
+      {
+        "name": "Mullvad VPN",
+        "id": "MullvadVPN.MullvadVPN",
+        "description": "Privacy-focused VPN."
+      },
+      {
+        "name": "Windscribe",
+        "id": "Windscribe.Windscribe",
+        "description": "VPN with a free tier."
+      },
+      {
+        "name": "Avast Free Antivirus",
+        "id": "XPDNZJFNCR1B07",
+        "description": "Free antivirus."
+      },
+      {
+        "name": "Bitdefender",
+        "id": "Bitdefender.Bitdefender",
+        "description": "Antivirus and internet security."
+      },
+      {
+        "name": "ESET NOD32",
+        "id": "ESET.Security",
+        "description": "Antivirus protection."
+      },
+      {
+        "name": "Nmap",
+        "id": "Insecure.Nmap",
+        "description": "Network discovery and security scanner."
+      },
+      {
+        "name": "Burp Suite Community",
+        "id": "PortSwigger.BurpSuite.Community",
+        "description": "Web security testing toolkit."
+      },
+      {
+        "name": "x64dbg",
+        "id": "x64dbg.x64dbg",
+        "description": "Open-source debugger for Windows."
+      },
+      {
+        "name": "Gpg4win",
+        "id": "GnuPG.Gpg4win",
+        "description": "Email and file encryption with GnuPG."
+      },
+      {
+        "name": "Simplewall",
+        "id": "Henry++.simplewall",
+        "description": "Lightweight firewall configuration tool."
+      },
+      {
+        "name": "Portmaster",
+        "id": "Safing.Portmaster",
+        "description": "Privacy-focused network monitor and firewall."
+      },
+      {
+        "name": "Yubico Authenticator",
+        "id": "Yubico.Authenticator",
+        "description": "Manage your YubiKey and one-time codes."
+      }
+    ]
+  },
+  {
+    "title": "Productivity",
+    "apps": [
+      {
+        "name": "LibreOffice",
+        "id": "TheDocumentFoundation.LibreOffice",
+        "description": "Free, full-featured office suite."
+      },
+      {
+        "name": "Obsidian",
+        "id": "Obsidian.Obsidian",
+        "description": "Markdown knowledge base with linked notes."
+      },
+      {
+        "name": "Notion",
+        "id": "Notion.Notion",
+        "description": "All-in-one workspace for notes and projects."
+      },
+      {
+        "name": "Joplin",
+        "id": "Joplin.Joplin",
+        "description": "Open-source note-taking and to-do app."
+      },
+      {
+        "name": "Todoist",
+        "id": "Doist.Todoist",
+        "description": "To-do list and task manager."
+      },
+      {
+        "name": "Zotero",
+        "id": "DigitalScholar.Zotero",
+        "description": "Reference manager for research."
+      },
+      {
+        "name": "Dropbox",
+        "id": "Dropbox.Dropbox",
+        "description": "Cloud file storage and sync."
+      },
+      {
+        "name": "Google Drive",
+        "id": "Google.GoogleDrive",
+        "description": "Cloud storage and sync from Google."
+      },
+      {
+        "name": "OneDrive",
+        "id": "Microsoft.OneDrive",
+        "description": "Microsoft cloud storage and sync."
+      },
+      {
+        "name": "Nextcloud Desktop",
+        "id": "Nextcloud.NextcloudDesktop",
+        "description": "Sync client for self-hosted Nextcloud."
+      },
+      {
+        "name": "Syncthing",
+        "id": "Syncthing.Syncthing",
+        "description": "Continuous peer-to-peer file synchronization."
+      },
+      {
+        "name": "Mega",
+        "id": "Mega.MEGASync",
+        "description": "Encrypted cloud storage."
+      },
+      {
+        "name": "Anki",
+        "id": "Anki.Anki",
+        "description": "Flashcards with spaced repetition."
+      },
+      {
+        "name": "Microsoft 365",
+        "id": "Microsoft.Office",
+        "description": "Word, Excel, PowerPoint and more."
+      },
+      {
+        "name": "Logseq",
+        "id": "Logseq.Logseq",
+        "description": "Privacy-first outliner and knowledge base."
+      },
+      {
+        "name": "AnyDesk",
+        "id": "AnyDesk.AnyDesk",
+        "description": "Fast remote desktop access."
+      },
+      {
+        "name": "TeamViewer",
+        "id": "TeamViewer.TeamViewer",
+        "description": "Remote support and access."
+      },
+      {
+        "name": "Outlook",
+        "id": "Microsoft.Outlook",
+        "description": "Email and calendar from Microsoft."
+      },
+      {
+        "name": "ONLYOFFICE Desktop Editors",
+        "id": "ONLYOFFICE.DesktopEditors",
+        "description": "Office suite compatible with Microsoft formats."
+      },
+      {
+        "name": "WPS Office",
+        "id": "Kingsoft.WPSOffice",
+        "description": "Office suite with Word, Excel and PowerPoint compatibility."
+      },
+      {
+        "name": "Mattermost",
+        "id": "Mattermost.MattermostDesktop",
+        "description": "Open-source team chat."
+      },
+      {
+        "name": "Miro",
+        "id": "Miro.Miro",
+        "description": "Online collaborative whiteboard."
+      },
+      {
+        "name": "AppFlowy",
+        "id": "AppFlowy.AppFlowy",
+        "description": "Open-source Notion alternative."
+      },
+      {
+        "name": "Toggl Track",
+        "id": "Toggl.TogglTrack",
+        "description": "Time tracking."
+      },
+      {
+        "name": "Zettlr",
+        "id": "Zettlr.Zettlr",
+        "description": "Markdown editor for research and writing."
+      },
+      {
+        "name": "MarkText",
+        "id": "MarkText.MarkText",
+        "description": "Simple Markdown editor."
+      },
+      {
+        "name": "Okular",
+        "id": "KDE.Okular",
+        "description": "Universal document viewer."
+      },
+      {
+        "name": "Foxit PhantomPDF",
+        "id": "Foxit.PhantomPDF",
+        "description": "Full PDF editor."
+      },
+      {
+        "name": "PDFgear",
+        "id": "PDFgear.PDFgear",
+        "description": "Free PDF editor, converter and reader."
+      },
+      {
+        "name": "PDF24 Creator",
+        "id": "geeksoftwareGmbH.PDF24Creator",
+        "description": "PDF tools and converters."
+      },
+      {
+        "name": "Mendeley Reference Manager",
+        "id": "Elsevier.MendeleyReferenceManager",
+        "description": "Manage and cite research papers."
+      }
+    ]
+  },
+  {
+    "title": "System & Drivers",
+    "apps": [
+      {
+        "name": "Microsoft Visual C++ Redistributable 2015-2022",
+        "id": "Microsoft.VCRedist.2015+.x64",
+        "description": "Runtime libraries required by many apps and games."
+      },
+      {
+        "name": "DirectX Runtime",
+        "id": "Microsoft.DirectX",
+        "description": "DirectX runtime for older games."
+      },
+      {
+        "name": ".NET Desktop Runtime 8",
+        "id": "Microsoft.DotNet.DesktopRuntime.8",
+        "description": "Runtime for .NET 8 desktop apps."
+      },
+      {
+        "name": "Java Runtime (Temurin 21)",
+        "id": "EclipseAdoptium.Temurin.21.JRE",
+        "description": "Java runtime from Eclipse Adoptium."
+      },
+      {
+        "name": "Java JDK (Temurin 21)",
+        "id": "EclipseAdoptium.Temurin.21.JDK",
+        "description": "Java development kit from Eclipse Adoptium."
+      },
+      {
+        "name": "DDU",
+        "id": "Wagnardsoft.DisplayDriverUninstaller",
+        "description": "Completely remove graphics drivers."
+      },
+      {
+        "name": "Snappy Driver Installer Origin",
+        "id": "GlennDelahoy.SnappyDriverInstallerOrigin",
+        "description": "Offline driver installer and updater."
+      },
+      {
+        "name": "LibreHardwareMonitor",
+        "id": "LibreHardwareMonitor.LibreHardwareMonitor",
+        "description": "Temperatures, fan speeds and loads."
+      },
+      {
+        "name": "Core Temp",
+        "id": "ALCPU.CoreTemp",
+        "description": "CPU temperature monitor."
+      },
+      {
+        "name": "OCCT",
+        "id": "OCBase.OCCT.Personal",
+        "description": "Stress testing and monitoring."
+      },
+      {
+        "name": "WSL",
+        "id": "Microsoft.WSL",
+        "description": "Windows Subsystem for Linux."
+      },
+      {
+        "name": "Ubuntu (WSL)",
+        "id": "Canonical.Ubuntu.2404",
+        "description": "Ubuntu 24.04 for Windows Subsystem for Linux."
+      },
+      {
+        "name": "VirtualBox",
+        "id": "Oracle.VirtualBox",
+        "description": "Run virtual machines."
+      },
+      {
+        "name": "Java Runtime (Temurin 17)",
+        "id": "EclipseAdoptium.Temurin.17.JRE",
+        "description": "Java runtime 17 from Eclipse Adoptium."
+      },
+      {
+        "name": "Oracle JDK 21",
+        "id": "Oracle.JDK.21",
+        "description": "Oracle Java development kit 21."
+      },
+      {
+        "name": ".NET Runtime 8",
+        "id": "Microsoft.DotNet.Runtime.8",
+        "description": "Runtime for .NET 8 console apps."
+      },
+      {
+        "name": ".NET Desktop Runtime 6",
+        "id": "Microsoft.DotNet.DesktopRuntime.6",
+        "description": "Runtime for .NET 6 desktop apps."
+      },
+      {
+        "name": "Microsoft Visual C++ Redistributable 2015-2022 (x86)",
+        "id": "Microsoft.VCRedist.2015+.x86",
+        "description": "32-bit Visual C++ runtime."
+      },
+      {
+        "name": "Microsoft Edge WebView2",
+        "id": "Microsoft.EdgeWebView2Runtime",
+        "description": "Runtime for apps that embed web content."
+      },
+      {
+        "name": "Windows Subsystem for Android Tools",
+        "id": "Google.PlatformTools",
+        "description": "Android platform tools: adb and fastboot."
+      },
+      {
+        "name": "Scrcpy",
+        "id": "Genymobile.scrcpy",
+        "description": "Display and control Android devices from your PC."
+      },
+      {
+        "name": "Intel Driver & Support Assistant",
+        "id": "Intel.IntelDriverAndSupportAssistant",
+        "description": "Detects and updates Intel drivers."
+      },
+      {
+        "name": "Intel Graphics Command Center",
+        "id": "9PLFNLNT3G5G",
+        "description": "Intel graphics settings."
+      },
+      {
+        "name": "Realtek Audio Console",
+        "id": "9P2B8MCSVPLN",
+        "description": "Configure Realtek audio."
+      },
+      {
+        "name": "MSI Center",
+        "id": "9NVMNJCR03XV",
+        "description": "MSI hardware control center."
+      },
+      {
+        "name": "ASUS Armoury Crate",
+        "id": "9N5TDP8VCMHS",
+        "description": "ASUS hardware control center."
+      },
+      {
+        "name": "GPU-Z",
+        "id": "TechPowerUp.GPU-Z",
+        "description": "Graphics card information."
+      },
+      {
+        "name": "AIDA64 Extreme",
+        "id": "FinalWire.AIDA64.Extreme",
+        "description": "System diagnostics and benchmarking."
+      },
+      {
+        "name": "Cinebench",
+        "id": "Maxon.CinebenchR23",
+        "description": "CPU rendering benchmark."
+      },
+      {
+        "name": "FurMark",
+        "id": "Geeks3D.FurMark.2",
+        "description": "GPU stress test."
+      },
+      {
+        "name": "Hyper-V Manager Tools",
+        "id": "Microsoft.WindowsAdminCenter",
+        "description": "Manage servers and clusters from the browser."
+      },
+      {
+        "name": "QEMU",
+        "id": "SoftwareFreedomConservancy.QEMU",
+        "description": "Machine emulator and virtualizer."
+      },
+      {
+        "name": "Vagrant",
+        "id": "Hashicorp.Vagrant",
+        "description": "Build and manage virtual machine environments."
+      },
+      {
+        "name": "Multipass",
+        "id": "Canonical.Multipass",
+        "description": "Quick Ubuntu virtual machines."
+      },
+      {
+        "name": "Debian (WSL)",
+        "id": "Debian.Debian",
+        "description": "Debian for Windows Subsystem for Linux."
+      }
+    ]
+  },
+  {
+    "title": "Education & Science",
+    "apps": [
+      {
+        "name": "Anaconda",
+        "id": "Anaconda.Anaconda3",
+        "description": "Python/R data science distribution."
+      },
+      {
+        "name": "Miniconda",
+        "id": "Anaconda.Miniconda3",
+        "description": "Minimal conda installer."
+      },
+      {
+        "name": "RStudio",
+        "id": "Posit.RStudio",
+        "description": "IDE for the R language."
+      },
+      {
+        "name": "R",
+        "id": "RProject.R",
+        "description": "R statistical computing language."
+      },
+      {
+        "name": "GeoGebra Classic",
+        "id": "GeoGebra.Classic",
+        "description": "Interactive math and geometry."
+      },
+      {
+        "name": "Octave",
+        "id": "GNU.Octave",
+        "description": "Numerical computation, MATLAB-compatible."
+      },
+      {
+        "name": "LaTeX (MiKTeX)",
+        "id": "MiKTeX.MiKTeX",
+        "description": "TeX/LaTeX distribution."
+      },
+      {
+        "name": "TeXstudio",
+        "id": "TeXstudio.TeXstudio",
+        "description": "LaTeX editor."
+      },
+      {
+        "name": "Stellarium",
+        "id": "Stellarium.Stellarium",
+        "description": "Realistic planetarium."
+      },
+      {
+        "name": "Positron",
+        "id": "Posit.Positron",
+        "description": "Data science IDE."
+      },
+      {
+        "name": "Orange",
+        "id": "UniversityOfLjubljana.Orange",
+        "description": "Visual data mining and machine learning."
+      },
+      {
+        "name": "Julia",
+        "id": "Julialang.Julia",
+        "description": "High-performance language for technical computing."
+      },
+      {
+        "name": "Avogadro",
+        "id": "OpenChemistry.Avogadro2",
+        "description": "Molecular editor and visualizer."
+      },
+      {
+        "name": "PyMOL",
+        "id": "Schrodinger.PyMOL",
+        "description": "Molecular visualization system."
+      },
+      {
+        "name": "QGIS",
+        "id": "OSGeo.QGIS",
+        "description": "Geographic information system."
+      },
+      {
+        "name": "Google Earth Pro",
+        "id": "Google.EarthPro",
+        "description": "Explore the world in 3D."
+      },
+      {
+        "name": "Logisim Evolution",
+        "id": "logisim-evolution.logisim-evolution",
+        "description": "Digital logic designer and simulator."
+      },
+      {
+        "name": "Arduino IDE",
+        "id": "ArduinoSA.IDE.stable",
+        "description": "Program Arduino boards."
+      },
+      {
+        "name": "KiCad",
+        "id": "KiCad.KiCad",
+        "description": "Electronic design automation suite."
+      },
+      {
+        "name": "Thonny",
+        "id": "AivarAnnamaa.Thonny",
+        "description": "Python IDE for beginners."
+      },
+      {
+        "name": "Mu Editor",
+        "id": "Mu.Mu",
+        "description": "Simple Python editor for beginners."
+      }
+    ]
+  }
+]

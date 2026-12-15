@@ -1,0 +1,19 @@
+[package]
+name = "winget_store"
+version = "0.1.0"
+edition = "2024"
+description = "A simple graphical store for installing and removing apps with winget"
+license = "MIT"
+repository = "https://github.com/Sedi98/WingetStore"
+readme = "README.md"
+keywords = ["winget", "windows", "gui", "package-manager"]
+categories = ["gui"]
+
+[dependencies]
+gpui-kit = "1.0.0"
+serde_json = "1.0.157"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
