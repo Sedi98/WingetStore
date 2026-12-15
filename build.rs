@@ -2,6 +2,7 @@
 use std::{env, fs, path::PathBuf};
 
 fn main() {
+    embed_icon();
     let dir = PathBuf::from(env::var("CARGO_MANIFEST_DIR").unwrap()).join("assets/locales");
     println!("cargo:rerun-if-changed={}", dir.display());
     let mut files: Vec<_> = fs::read_dir(&dir)
@@ -26,3 +27,15 @@ fn main() {
     )
     .unwrap();
 }
+
+/// Gives the .exe its icon (Explorer, taskbar, Alt-Tab).
+#[cfg(windows)]
+fn embed_icon() {
+    println!("cargo:rerun-if-changed=assets/icon/app.ico");
+    let mut res = winresource::WindowsResource::new();
+    res.set_icon("assets/icon/app.ico");
+    res.compile().expect("embed icon");
+}
+
+#[cfg(not(windows))]
+fn embed_icon() {}
