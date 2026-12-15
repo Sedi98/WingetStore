@@ -28,3 +28,11 @@ Install/uninstall via real winget not exercised end-to-end (would modify this ma
 - [x] `ui/choice_select.rs` generic dropdown (replaces lang_select); `settings.rs` persisted prefs + `ThemePref` (system/light/dark)
 - [x] Icon-only `Sidebar` (Apps, Settings); settings page with language + theme selects; new locale keys in all 4 languages
 - Verified: clippy clean, 9 tests, launched with dark theme (screenshot: dark cards + icon sidebar). Select dropdown clicks not exercised by me.
+
+## Settings page redesign (advisor-reviewed, gpui-kit design guides)
+- [x] `ui/settings_page.rs`: scrollable, width-limited page; title + subtitle; sections (heading + one card, divided rows); row = label + description left, control right
+- [x] Theme: 3-option `Select` -> segmented `ButtonGroup` (small visible set); remove `theme_select` state/subscription/relabel from `store.rs`
+- [x] New locale keys (section headings, row descriptions, subtitle) in all 4 locales
+- [x] clippy + tests, launch (screenshots NOT taken, see review)
+
+Review: clippy clean, 9 tests pass (incl. locale-key check), app launches and stays running. Not exercised by me: opening the Settings page, theme button clicks, light/dark screenshots (no GUI driver available here). Removed now-unused `choice_select::relabel` and `theme_select` state.

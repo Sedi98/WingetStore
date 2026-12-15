@@ -25,17 +25,9 @@ pub enum Page {
     Settings,
 }
 
-fn theme_choices(i18n: &I18n) -> Vec<Choice> {
-    ThemePref::ALL
-        .into_iter()
-        .map(|p| Choice::new(p.code(), i18n.t(&format!("theme.{}", p.code()))))
-        .collect()
-}
-
 pub struct Store {
     pub query: Entity<InputState>,
     pub lang_select: Entity<ChoiceSelect>,
-    pub theme_select: Entity<ChoiceSelect>,
     pub theme: ThemePref,
     pub page: Page,
     pub selection: Selection,
@@ -76,20 +68,11 @@ impl Store {
         });
         let theme = ThemePref::load();
         theme.apply(window, cx);
-        let theme_select = choice_select::state(theme_choices(&i18n), theme.code(), window, cx);
-        let theme_sub = cx.subscribe_in(&theme_select, window, |this, _, event, window, cx| {
-            if let SelectEvent::Confirm(Some(code)) = event
-                && let Some(pref) = ThemePref::from_code(code)
-            {
-                this.set_theme(pref, window, cx);
-            }
-        });
         let (categories, warning) = catalog::load();
         let mut this = Self {
             categories,
             query,
             lang_select,
-            theme_select,
             theme,
             page: Page::Apps,
             selection: Selection::default(),
@@ -100,7 +83,7 @@ impl Store {
             i18n,
             generation: 0,
             _search_task: Task::ready(()),
-            _subscriptions: vec![sub, lang_sub, theme_sub],
+            _subscriptions: vec![sub, lang_sub],
         };
         this.refresh_installed(cx);
         if let Some(w) = warning {
@@ -192,13 +175,6 @@ impl Store {
         let placeholder = self.i18n.t("search.placeholder");
         self.query
             .update(cx, |q, cx| q.set_placeholder(placeholder, window, cx));
-        choice_select::relabel(
-            &self.theme_select,
-            theme_choices(&self.i18n),
-            self.theme.code(),
-            window,
-            cx,
-        );
         cx.notify();
     }
 

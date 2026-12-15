@@ -47,18 +47,3 @@ pub fn state<T: 'static>(
         .map(IndexPath::new);
     cx.new(|cx| SelectState::new(SearchableVec::new(choices), selected, window, cx))
 }
-
-/// Replace the options (e.g. after a language change) keeping `current` selected.
-pub fn relabel<T: 'static>(
-    select: &Entity<ChoiceSelect>,
-    choices: Vec<Choice>,
-    current: &str,
-    window: &mut Window,
-    cx: &mut Context<T>,
-) {
-    let current: SharedString = current.to_string().into();
-    select.update(cx, |s, cx| {
-        s.set_items(SearchableVec::new(choices), window, cx);
-        s.set_selected_value(&current, window, cx);
-    });
-}

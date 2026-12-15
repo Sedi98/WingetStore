@@ -6,8 +6,12 @@ All notable changes are documented here. Format based on [Keep a Changelog](http
 
 ### Added
 - Donation link (GitHub Sponsor button and README)
+- Application icon (Fluent UI System Icons, MIT) embedded in the executable
 - Icon-only sidebar with Apps and Settings pages
 - Settings page: language dropdown and theme (System / Light / Dark), both remembered
+
+### Changed
+- Redesigned settings page: scrollable, grouped sections with descriptions, theme as a segmented control
 
 ## [0.1.0] - 2026-12-15
 

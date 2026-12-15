@@ -1,18 +1,19 @@
 //! Rendering of the main window.
-use gpui_kit::component::Disableable as _;
 use gpui_kit::component::{
     ActiveTheme as _, IconName,
-    button::{Button, ButtonVariants as _},
+    button::{Button, ButtonGroup, ButtonVariants as _},
     input::Input,
     select::Select,
     sidebar::{Sidebar, SidebarCollapsible, SidebarMenu, SidebarMenuItem},
 };
+use gpui_kit::component::{Disableable as _, Selectable as _};
 use gpui_kit::{
-    AnyElement, App, Context, Hsla, InteractiveElement as _, IntoElement, ParentElement as _,
-    Render, StatefulInteractiveElement as _, Styled as _, Window, div, px,
+    AnyElement, Context, Hsla, InteractiveElement as _, IntoElement, ParentElement as _, Render,
+    SharedString, StatefulInteractiveElement as _, Styled as _, Window, div, px,
 };
 
 use crate::model::{Entry, Status};
+use crate::settings::ThemePref;
 use crate::store::{Page, Store};
 use crate::ui::{card, settings_page, status_bar::status_bar};
 
@@ -136,21 +137,47 @@ impl Store {
             )
     }
 
-    fn settings_view(&self, cx: &App) -> impl IntoElement {
+    fn settings_view(&self, cx: &mut Context<Self>) -> AnyElement {
+        let t = &self.i18n;
+        let theme_group = ButtonGroup::new("theme-pref")
+            .outline()
+            .compact()
+            .children(ThemePref::ALL.into_iter().map(|p| {
+                Button::new(SharedString::from(format!("theme-{}", p.code())))
+                    .label(t.t(&format!("theme.{}", p.code())))
+                    .selected(self.theme == p)
+            }))
+            .on_click(cx.listener(|this, clicks: &Vec<usize>, window, cx| {
+                if let Some(&pref) = clicks.first().and_then(|&i| ThemePref::ALL.get(i)) {
+                    this.set_theme(pref, window, cx);
+                }
+            }));
         settings_page::page(
-            self.i18n.t("settings.title"),
+            t.t("settings.title"),
+            t.t("settings.subtitle"),
             vec![
-                settings_page::row(
-                    self.i18n.t("settings.language"),
-                    Select::new(&self.lang_select).w(px(180.)),
+                settings_page::section(
+                    t.t("settings.section.general"),
+                    vec![settings_page::row(
+                        t.t("settings.language"),
+                        t.t("settings.language.desc"),
+                        Select::new(&self.lang_select).w(px(180.)),
+                        cx,
+                    )],
                     cx,
                 ),
-                settings_page::row(
-                    self.i18n.t("settings.theme"),
-                    Select::new(&self.theme_select).w(px(180.)),
+                settings_page::section(
+                    t.t("settings.section.appearance"),
+                    vec![settings_page::row(
+                        t.t("settings.theme"),
+                        t.t("settings.theme.desc"),
+                        theme_group,
+                        cx,
+                    )],
                     cx,
                 ),
             ],
+            cx,
         )
     }
 
