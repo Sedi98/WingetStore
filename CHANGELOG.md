@@ -5,6 +5,7 @@ All notable changes are documented here. Format based on [Keep a Changelog](http
 ## [Unreleased]
 
 ### Added
+- Donation link (GitHub Sponsor button and README)
 - Icon-only sidebar with Apps and Settings pages
 - Settings page: language dropdown and theme (System / Light / Dark), both remembered
 

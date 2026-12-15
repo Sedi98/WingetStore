@@ -48,6 +48,10 @@ cargo test
 Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 Security issues: see [SECURITY.md](SECURITY.md).
 
+## Support
+
+If WingetStore is useful to you, you can support its development: [Donate](https://cayvoy.com/donate/sadi5309). Thank you!
+
 ## License
 
 [MIT](LICENSE) © 2026 Sedi98
